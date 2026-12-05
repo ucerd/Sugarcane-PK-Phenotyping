@@ -1,0 +1,2 @@
+# Historical results
+paper_table5.csv records the original published-in-manuscript aggregate values, with the LBP–KNN and ResNet-50–LDA macro metrics recalculated from the retained count matrices. Only those two rows were independently checked against available matrices. Separate random test partitions and unfiltered duplicates were used. These are not a corrected common-partition comparison. The code never reads this table during training or testing; the compare command is descriptive only.

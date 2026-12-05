@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+data/
+outputs/
+*.joblib
+*.npz
+*.pt
+.DS_Store
+
+# MATLAB and generated artifacts
+*.asv
+*.mat
+*.npz
+*.joblib
+outputs/

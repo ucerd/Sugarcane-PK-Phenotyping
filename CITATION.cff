@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated manuscript and dataset."
+type: software
+title: "Sugarcane-PK Phenotyping: Python and MATLAB benchmark"
+version: 2.0.0
+authors:
+  - family-names: Hussain
+    given-names: Tassadaq
+    affiliation: "Centre for AI and Big Data, Namal University, Mianwali, Pakistan"
+    orcid: "https://orcid.org/0000-0003-0540-3944"
+preferred-citation:
+  type: article
+  title: "Expert-guided RGB phenotyping for machine-vision identification of five Pakistani sugarcane varieties"
+  authors:
+    - family-names: Hussain
+      given-names: Tassadaq
+    - family-names: Alharbi
+      given-names: Soltan
+    - family-names: Bano
+      given-names: Mukhtiar
+    - family-names: Geok
+      given-names: Tan Kim
+  year: 2026
+references:
+  - type: dataset
+    title: "Sugarcane-PK v1.0"
+    doi: 10.5281/zenodo.18619387
+    authors:
+      - family-names: Hussain
+        given-names: Tassadaq
+    year: 2026

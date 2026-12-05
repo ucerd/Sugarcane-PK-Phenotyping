@@ -1,0 +1,23 @@
+{
+  "version": "2.0.0",
+  "dataset_doi": "10.5281/zenodo.18619387",
+  "archive_image_count": 7361,
+  "historical_training_count": 5153,
+  "historical_test_count": 2208,
+  "default_protocol": "validation",
+  "test_fraction": 0.3,
+  "test_rounding": "floor",
+  "cv_folds": 0,
+  "fused_and_deep_pca_components": 32,
+  "individual_pca_variance_reconstruction": 0.95,
+  "svm_c": 1.0,
+  "knn_k": 5,
+  "knn_metric": "cosine",
+  "reconstructed_seed": 42,
+  "handcrafted_size_reconstruction": 64,
+  "dimensions": {"HOG":1764,"LBP":59,"SFTA":24,"HOG+LBP+SFTA":1847,"ResNet-50":2048},
+  "deep_image_size": 224,
+  "sfta_thresholds_reconstruction": 4,
+  "sfta_quantization_levels": 32,
+  "bootstrap_repetitions": 10000
+}
